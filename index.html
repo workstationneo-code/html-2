@@ -58,12 +58,12 @@ ol,ul{padding-left:21px;margin:9px 0 18px}li{padding-left:4px;margin:7px 0}
  html,body{background:#fff!important}
  .topbar{display:none!important}
  main{max-width:none;margin:0;padding:0}
- .page{width:210mm;height:297mm;min-height:297mm;margin:0;padding:16mm 17mm 19mm;box-shadow:none;overflow:hidden;break-after:page;page-break-after:always}
+ .page{width:210mm;height:auto;min-height:297mm;margin:0;padding:14mm 16mm 17mm;box-shadow:none;overflow:visible;break-after:page;page-break-after:always}
  .page:last-child{break-after:auto;page-break-after:auto}
  .page:after{left:17mm;bottom:7mm}.page-no{right:17mm;bottom:7mm}
  *{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
  h1{font-size:58pt}h2{font-size:27pt}
- .chart-card,table,.panel,.notice,.callout{break-inside:avoid}
+ .chart-card,table,.panel,.notice,.callout{break-inside:avoid}\n .page{orphans:3;widows:3}\n .page h2,.page h3{break-after:avoid}\n .page table{font-size:10.5px}\n .page td,.page th{padding:7px 8px}
 }
 </style>
 </head>
@@ -230,7 +230,7 @@ ol,ul{padding-left:21px;margin:9px 0 18px}li{padding-left:4px;margin:7px 0}
 </svg>
 </div>
 <div class="chart-card">
-<div class="chart-heading"><strong>04 — Cumulative frequency</strong><span>Ogive</span></div>
+<div class="chart-heading"><strong>04 — Cumulative frequency</strong><span>Ogive · cumulative number of students</span></div>
 <svg viewBox="0 0 330 220" role="img" aria-label="Ogive reaches cumulative frequency 30">
 <g class="chart-grid"><path d="M35 25H310M35 70H310M35 115H310M35 160H310"/></g><path class="axis" d="M35 20V165H310"/>
 <polyline points="55,150 103,115 151,70 199,35 247,20 295,10" fill="none" stroke="#203849" stroke-width="3"/>
