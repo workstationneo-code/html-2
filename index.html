@@ -128,7 +128,7 @@ function analyze(){
  const min=hours[0],max=hours[n-1],range=max-min,mean=hours.reduce((a,b)=>a+b,0)/n,median=n%2?hours[(n-1)/2]:(hours[n/2-1]+hours[n/2])/2;
  const freq={};hours.forEach(v=>freq[v]=(freq[v]||0)+1);
  let modeVal=Object.keys(freq).sort((a,b)=>freq[b]-freq[a]||Number(a)-Number(b))[0],modeCount=freq[modeVal];
- let width=range===0?1:Math.ceil((range/6)*10)/10;if(width<=0)width=1;
+ let width=range===0?1:Math.max(1,Math.ceil(range/6));
  let start=Math.floor(min/width)*width;let classes=[];
  for(let i=0;i<6;i++){let lo=+(start+i*width).toFixed(6),hi=+(lo+width).toFixed(6),f=hours.filter(v=>v>=lo&&(i===5?v<=hi:v<hi)).length;classes.push({lo,hi,mid:+((lo+hi)/2).toFixed(3),f,cum:0});}
  let cum=0;classes.forEach(c=>{cum+=c.f;c.cum=cum;});
