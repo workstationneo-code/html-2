@@ -6,7 +6,7 @@
 <style>
 :root{--blue:#087db8;--cyan:#16b7dc;--navy:#123b59;--ink:#202b33;--muted:#596873;--line:#aebbc3;--pale:#eaf7fb}
 *{box-sizing:border-box}body{margin:0;background:#e8edf0;color:var(--ink);font:15px/1.5 Arial,Helvetica,sans-serif}
-header{background:#fff;border-bottom:3px solid var(--cyan);padding:16px max(18px,calc((100% - 1040px)/2));font-weight:800;color:var(--navy);letter-spacing:.06em}
+header{background:#fff;border-bottom:3px solid var(--cyan);padding:12px max(18px,calc((100% - 1040px)/2));font-weight:800;color:var(--navy);letter-spacing:.06em;display:flex;align-items:center;justify-content:space-between;gap:12px}
 main{max-width:1040px;margin:24px auto;padding:0 16px}.page{background:#fff;padding:36px 42px;margin-bottom:20px;border:1px solid #d2dce1;box-shadow:0 2px 12px #17344b0d}
 .kicker{font-size:12px;color:var(--blue);font-weight:800;border-bottom:2px solid var(--cyan);padding-bottom:8px;margin-bottom:20px}
 h1{font-size:34px;color:var(--navy);margin:0 0 10px}h2{font-size:29px;color:var(--navy);margin:8px 0 12px}h3{font-size:18px;color:var(--navy);margin:24px 0 9px}p{margin:8px 0 14px}.muted,.small{color:var(--muted)}.small{font-size:11px}
@@ -18,10 +18,10 @@ table{width:100%;border-collapse:collapse;margin:10px 0 18px;font-size:12px}th{b
 .notice{padding:14px 17px;background:var(--pale);border:1px solid var(--cyan);margin:16px 0}.notice b{display:block;color:#075d8b;font-size:11px;letter-spacing:.07em;text-transform:uppercase;margin-bottom:4px}
 footer{max-width:1040px;margin:0 auto 24px;padding:0 16px;color:#667781;font-size:10px;letter-spacing:.08em}
 @media(max-width:700px){.page{padding:24px 18px}.formgrid{grid-template-columns:1fr 1fr}.stats{grid-template-columns:1fr}h1{font-size:29px}}
-@media print{body{background:#fff}header{padding:12px 0;border-bottom:2px solid var(--cyan)}main{margin:0 auto;padding:0}.page{box-shadow:none;border:0;padding:18px 10px;margin:0;break-inside:avoid}.no-print{display:none!important}footer{margin-top:15px}*{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}table{font-size:9px}td,th{padding:6px}}
+@page{size:A4 portrait;margin:12mm}@media print{body{background:#fff;font-size:11px}header{padding:0 0 9px;border-bottom:2px solid var(--cyan);margin-bottom:12px}main{max-width:none;margin:0;padding:0}.page{box-shadow:none;border:0;padding:4mm 0;margin:0;break-after:page;page-break-after:always}.page:last-child{break-after:auto;page-break-after:auto}.no-print{display:none!important}footer{margin-top:10px;padding:0}*{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}table{font-size:9px;break-inside:auto}tr{break-inside:avoid;page-break-inside:avoid}td,th{padding:6px}h1{font-size:26px}h2{font-size:23px}h3{font-size:15px}}
 </style></head>
 <body>
-<header>GENESIS <span style="color:var(--blue)">/ STATISTICS</span></header>
+<header class="topbar"><span>GENESIS <span style="color:var(--blue)">/ STATISTICS</span></span><button class="no-print" type="button" onclick="window.print()">PRINT / SAVE PDF</button></header>
 <main>
 <section class="page" id="entry">
 <div class="kicker">Live data workspace · Step 3 · Collect responses</div>
