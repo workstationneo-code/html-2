@@ -1,282 +1,169 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f5f3ee">
-<title>Sleep Study — Our School in Numbers</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0879b9">
+<title>Our School in Numbers | Genesis International School</title>
 <style>
-:root{--ink:#17212b;--muted:#4f5d68;--paper:#fff;--canvas:#fff;--line:#252525;--accent:#05afe0;--accent-dark:#0877bd;--navy:#092e57;--yellow:#fff76a;--soft:#f2f7fa}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:#e9eef1;color:var(--ink);font:15px/1.55 Arial,Helvetica,sans-serif}
-.topbar{height:60px;position:sticky;top:0;z-index:10;background:#fff;border-bottom:2px solid var(--accent);display:flex;align-items:center;justify-content:space-between;padding:0 max(20px,calc((100% - 1120px)/2));gap:20px}
-.wordmark{font-size:12px;font-weight:800;letter-spacing:.1em;color:var(--navy)}.wordmark span{color:#0877bd}
-.nav{display:flex;gap:18px}.nav a{font-size:12px;color:#263746;text-decoration:none}.nav a:hover{color:#0877bd}
-.print{border:0;background:var(--navy);color:#fff;padding:10px 16px;font-weight:700;font-size:12px;cursor:pointer}
-main{max-width:1120px;margin:24px auto;padding:0 18px}
-.page{background:var(--paper);margin:0 auto 24px;min-height:1050px;padding:48px 58px 68px;position:relative;box-shadow:0 2px 12px #17344b14;border:1px solid #d8e0e5;overflow:visible}
-.page:after{content:"GENESIS INTERNATIONAL SCHOOL  •  GRADE 12  •  AP STATISTICS";position:absolute;bottom:23px;left:58px;font-size:9px;letter-spacing:.08em;color:#687783}
-.page-no{position:absolute;bottom:21px;right:58px;font-size:10px;color:#687783}
-.kicker{font-size:13px;letter-spacing:.02em;font-weight:700;color:#0877bd;text-transform:none;border-bottom:2px solid var(--accent);padding-bottom:8px;margin-bottom:22px}
-h1,h2,h3,p{margin-top:0}
-h1{font-size:58px;line-height:1.02;letter-spacing:-.035em;font-weight:800;margin:30px 0 20px;max-width:800px;color:var(--navy)}
-h2{font-size:31px;line-height:1.12;letter-spacing:-.025em;margin:12px 0 22px;color:var(--ink)}
-h3{font-size:19px;line-height:1.25;margin:25px 0 10px;color:var(--ink)}
-p{margin-bottom:13px}
-.subtitle{font-size:19px;line-height:1.5;color:#394c5b;max-width:700px}
-.rule{height:1px;background:#b8c7d0;margin:25px 0}
-.cover-art{height:290px;margin:34px 0 27px;background:#08afe0;position:relative;overflow:hidden;padding:28px;color:#fff;border:1px solid #078bc4}
-.cover-art .label{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#07365e;font-weight:800}
-.cover-art .large{position:absolute;left:28px;bottom:22px;font-size:clamp(48px,8vw,90px);font-weight:800;line-height:.9;letter-spacing:-.05em;color:#fff}
-.cover-art svg{position:absolute;right:4%;top:4%;width:47%;height:92%}
-.meta-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid #222}
-.meta{padding:13px 14px;border-right:1px solid #222}.meta:last-child{border-right:0}.meta small,.eyebrow{display:block;color:#0877bd;font-size:10px;letter-spacing:.08em;text-transform:uppercase;font-weight:800}.meta strong{display:block;margin-top:5px;font-size:12px}
-.notice{padding:15px 18px;background:#e8f8fd;border:1px solid #05afe0;margin:22px 0;font-size:13px}.notice strong{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:5px;color:#075b8d}
-.callout{padding:18px 20px;background:#e7f7fc;color:#102b40;border-left:6px solid var(--accent);margin:20px 0}.callout strong{display:block;color:#0877bd;font-size:11px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.three{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.panel{border:1px solid #222;padding:17px 18px;background:#fff}.panel.soft{background:#f1f8fb;border-color:#9cb4c2}
-.panel .eyebrow{margin-bottom:7px}.panel p:last-child{margin-bottom:0}
-.big-stat{font-size:31px;line-height:1.1;font-weight:800;letter-spacing:-.03em;color:#0877bd}
-table{width:100%;border-collapse:collapse;margin:12px 0 22px;font-size:12px;line-height:1.45;border:1px solid #222}
-th{background:#08afe0;color:#072e4f;text-align:left;font-size:12px;font-weight:700}
-th,td{padding:9px 10px;border:1px solid #333;vertical-align:top}
-tbody tr:nth-child(even){background:#f5f7f8}
-ol,ul{padding-left:22px;margin:9px 0 18px}li{padding-left:4px;margin:7px 0}
-.step-list{counter-reset:step;list-style:none;padding:0}.step-list li{counter-increment:step;display:grid;grid-template-columns:32px 1fr;gap:12px;margin:13px 0}.step-list li:before{content:counter(step,decimal-leading-zero);color:#0877bd;font-size:12px;font-weight:800;padding-top:3px}
-.role{display:flex;justify-content:space-between;gap:20px;padding:11px 12px;border:1px solid #333;border-bottom:0;font-size:13px}.role:last-child{border-bottom:1px solid #333}.role b{background:#fff76a;padding:0 8px;margin:-11px 0 -11px -12px;display:flex;align-items:center;min-width:120px}
-.chart-card{border:1px solid #222;padding:15px 16px 10px;margin:14px 0 18px;background:#fff;break-inside:avoid}
-.chart-heading{display:flex;justify-content:space-between;gap:16px;align-items:baseline;margin-bottom:7px}.chart-heading strong{font-size:13px}.chart-heading span{font-size:10px;color:var(--muted)}
-.chart-card svg{display:block;width:100%;height:auto;max-height:300px}
-.chart-grid{stroke:#d6e0e5;stroke-width:1}.axis{stroke:#152c3e;stroke-width:1.5}.chart-text{font:11px Arial;fill:#354b5b}.chart-value{font:11px Arial;font-weight:bold;fill:#17232d}
-.insight{border-top:1px solid #9aabb4;padding:15px 0;display:grid;grid-template-columns:42px 1fr;gap:10px}.insight .number{font-size:12px;color:#0877bd;font-weight:800}.insight strong{font-size:19px;letter-spacing:-.02em;display:block;line-height:1.2;margin-bottom:4px}
-.small{font-size:11px;color:var(--muted)}.muted{color:var(--muted)}
-.warning{border:2px solid #e59a25;background:#fffbe8;padding:17px 19px;margin:20px 0}.warning strong{color:#8d5b00;font-size:12px;letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:7px}
-@media(max-width:760px){.topbar{padding:0 14px}.nav{display:none}main{padding:0 9px;margin:12px auto}.page{padding:30px 22px 62px;min-height:0;margin-bottom:13px}.page:after{left:22px;bottom:18px;font-size:7px}.page-no{right:22px;bottom:16px}h1{font-size:46px}h2{font-size:28px}.subtitle{font-size:17px}.meta-grid{grid-template-columns:1fr 1fr}.meta:nth-child(2){border-right:0}.meta:nth-child(-n+2){border-bottom:1px solid #222}.two,.three{grid-template-columns:1fr}.cover-art{height:220px}.cover-art svg{opacity:.65}.chart-heading{display:block}.chart-heading span{display:block}.role{align-items:stretch}.role b{min-width:100px}}
-@page{size:A4;margin:0}
-@media print{
- html,body{background:#fff!important}
- .topbar{display:none!important}
- main{max-width:none;margin:0;padding:0}
- .page{width:210mm;height:auto;min-height:297mm;margin:0;padding:14mm 16mm 17mm;box-shadow:none;border:0;overflow:visible;break-after:page;page-break-after:always}
- .page:last-child{break-after:auto;page-break-after:auto}
- .page:after{left:16mm;bottom:7mm}.page-no{right:16mm;bottom:7mm}
- *{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
- h1{font-size:48pt}h2{font-size:25pt}
- .chart-card,table,.panel,.notice,.callout{break-inside:avoid}
- .page h2,.page h3{break-after:avoid}
- .page table{font-size:10px}
- .page td,.page th{padding:7px 8px}
-}
-</style>
-</head>
+:root{--blue:#087db8;--cyan:#16b7dc;--navy:#123b59;--ink:#202b33;--muted:#596873;--line:#aebbc3;--paper:#fff;--pale:#eaf7fb;--yellow:#fff36a;--red:#a53a25}
+*{box-sizing:border-box}body{margin:0;background:#e8edf0;color:var(--ink);font:15px/1.5 Arial,Helvetica,sans-serif}button,input,select{font:inherit}
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:3px solid var(--cyan);display:flex;align-items:center;justify-content:space-between;padding:10px max(16px,calc((100% - 1120px)/2));gap:12px}.brand{font-weight:800;color:var(--navy);letter-spacing:.06em}.brand span{color:var(--blue)}nav{display:flex;gap:14px;flex-wrap:wrap}nav a{font-size:12px;color:var(--navy);text-decoration:none;font-weight:700}.actions{display:flex;gap:8px}button,.button{border:1px solid var(--blue);background:var(--blue);color:white;padding:9px 13px;cursor:pointer;font-weight:700;font-size:12px;text-decoration:none}button.secondary{background:white;color:var(--blue)}button.danger{background:#fff;color:#9d2f20;border-color:#9d2f20}
+main{max-width:1120px;margin:22px auto;padding:0 16px}.page{background:var(--paper);padding:38px 48px;margin:0 0 20px;border:1px solid #d2dce1;box-shadow:0 2px 12px #17344b0d;position:relative}.page:after{content:"GENESIS INTERNATIONAL SCHOOL  •  GRADE 12  •  AP STATISTICS";display:block;margin-top:32px;padding-top:10px;border-top:1px solid #c7d1d6;font-size:9px;letter-spacing:.08em;color:#667781}.kicker{font-size:12px;color:var(--blue);font-weight:800;border-bottom:2px solid var(--cyan);padding-bottom:8px;margin-bottom:20px}h1{font-size:56px;line-height:1.02;color:var(--navy);margin:24px 0 16px;letter-spacing:-.04em}h2{font-size:29px;color:var(--navy);margin:10px 0 17px;line-height:1.15}h3{font-size:18px;color:var(--navy);margin:23px 0 9px}p{margin:8px 0 13px}.lead{font-size:18px;color:#435765;max-width:760px}.hero{background:#12b5dc;color:#073858;padding:26px;margin:25px 0;border:1px solid #078bc4;min-height:170px;display:flex;align-items:end;justify-content:space-between;gap:20px}.hero strong{font-size:clamp(42px,8vw,76px);line-height:.9;color:white;letter-spacing:-.05em}.hero small{font-weight:800;letter-spacing:.1em;text-transform:uppercase}.meta{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid #333}.meta div{padding:12px;border-right:1px solid #333}.meta div:last-child{border:0}.meta small,.eyebrow{display:block;color:var(--blue);font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.meta b{font-size:13px}.notice,.callout{padding:14px 17px;background:var(--pale);border:1px solid var(--cyan);margin:16px 0}.notice b,.callout b{display:block;color:#075d8b;font-size:11px;letter-spacing:.07em;text-transform:uppercase;margin-bottom:4px}.warning{padding:15px 18px;border:2px solid #d99a25;background:#fff9df;margin:18px 0}.warning b{color:#855400;display:block;font-size:12px;margin-bottom:5px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:13px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.panel{border:1px solid #303a40;padding:15px;background:white}.panel.soft{background:#f0f8fb;border-color:#a9c2cf}.panel strong.big{font-size:28px;color:var(--blue);display:block;line-height:1.2}.muted,.small{color:var(--muted)}.small{font-size:11px}
+table{width:100%;border-collapse:collapse;margin:10px 0 18px;font-size:12px}th{background:#12b5dc;color:#073858;text-align:left}td,th{padding:8px 9px;border:1px solid #333;vertical-align:top}tbody tr:nth-child(even){background:#f3f7f9}
+ul,ol{padding-left:22px}li{margin:6px 0}.role{display:grid;grid-template-columns:130px 1fr;border:1px solid #333;border-bottom:0}.role:last-child{border-bottom:1px solid #333}.role b{background:var(--yellow);padding:9px}.role span{padding:9px}
+.formgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.field label{display:block;font-size:11px;font-weight:800;color:#385363;margin-bottom:4px}.field input,.field select{width:100%;padding:10px;border:1px solid #9eafb8;background:#fff;color:var(--ink)}.field.full{grid-column:1/-1}.form-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.status{font-size:12px;font-weight:700;color:var(--blue);margin-top:8px}
+.chartbox{border:1px solid #333;padding:12px;margin:12px 0;background:#fff;break-inside:avoid}.chartbox h3{margin:0 0 3px;font-size:15px}.chartbox p{font-size:10px;color:var(--muted);margin:0 0 5px}.chartbox svg{width:100%;height:auto;display:block}.chart-grid{stroke:#d5dfe4;stroke-width:1}.axis{stroke:#263b48;stroke-width:1.5}.chart-text{font:11px Arial;fill:#344b59}.chart-val{font:bold 11px Arial;fill:#172b38}
+.finding{display:grid;grid-template-columns:38px 1fr;border-top:1px solid #aab8c0;padding:13px 0;gap:10px}.finding .num{color:var(--blue);font-weight:800}.finding strong{font-size:17px;color:var(--navy)}.checklist label{display:flex;gap:9px;align-items:flex-start;padding:7px 0;border-bottom:1px solid #e0e6e9;font-size:13px}.checklist input{margin-top:3px}
+#recordsTable td,#recordsTable th{text-align:center}#recordsTable td:nth-child(4){text-align:left}
+@media(max-width:780px){header{position:static;flex-wrap:wrap}nav{order:3;width:100%;gap:10px}.page{padding:25px 20px}.grid2,.grid3{grid-template-columns:1fr}.formgrid{grid-template-columns:1fr 1fr}h1{font-size:44px}.meta{grid-template-columns:1fr}.meta div{border-right:0;border-bottom:1px solid #333}.meta div:last-child{border-bottom:0}.hero{min-height:130px}}
+@page{size:A4;margin:0}@media print{body{background:white}header,.no-print{display:none!important}main{max-width:none;margin:0;padding:0}.page{margin:0;border:0;box-shadow:none;padding:13mm 15mm 12mm;min-height:297mm;break-after:page;page-break-after:always}.page:last-child{break-after:auto;page-break-after:auto}.page:after{margin-top:18px}*{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}h1{font-size:42pt}h2{font-size:23pt}table{font-size:9px}td,th{padding:6px 7px}.chartbox{break-inside:avoid}.page .notice,.page .panel,.page table{break-inside:avoid}}
+</style></head>
 <body>
-<header class="topbar">
-<div class="wordmark">GENESIS <span> / STATISTICS</span></div>
-<nav class="nav"><a href="#question">Question</a><a href="#method">Method</a><a href="#variables">Variables</a><a href="#data">Data</a><a href="#graphs">Graphs</a><a href="#conclusion">Conclusion</a></nav>
-<button class="print" onclick="window.print()">PRINT / SAVE PDF</button>
-</header>
+<header><div class="brand">GENESIS <span>/ STATISTICS</span></div><nav><a href="#question">Question</a><a href="#method">Survey</a><a href="#variables">Variables</a><a href="#entry">Enter data</a><a href="#analysis">Analysis</a><a href="#graphs">Graphs</a><a href="#final">Conclusion</a></nav><div class="actions"><button class="secondary" onclick="window.print()">PRINT / PDF</button></div></header>
 <main>
 <section class="page">
-<div class="kicker">Grade 12 · AP Statistics · Trimester 1</div>
-<h1>Our School<br>in Numbers<span style="color:var(--accent)">.</span></h1>
-<p class="subtitle">A student research project exploring sleep duration and the habits that keep students awake.</p>
-<div class="cover-art">
-<div class="label">A study of student sleep habits</div>
-<svg viewBox="0 0 420 230" aria-hidden="true">
-<circle cx="275" cy="91" r="63" fill="#e8b49d"/>
-<circle cx="301" cy="71" r="62" fill="#203849"/>
-<path d="M0 180 Q90 115 180 180 T420 165 L420 230 L0 230Z" fill="#2c5365"/>
-<path d="M0 203 Q100 153 205 201 T420 190 L420 230 L0 230Z" fill="#b84c2b"/>
-<g fill="#f8f4ec"><circle cx="92" cy="50" r="2"/><circle cx="155" cy="92" r="2"/><circle cx="355" cy="35" r="2"/><circle cx="375" cy="122" r="2"/><circle cx="215" cy="22" r="2"/></g>
-</svg>
-<div class="large">SLEEP<br>STUDY</div>
-</div>
-<div class="meta-grid">
-<div class="meta"><small>School</small><strong>Genesis International</strong></div>
-<div class="meta"><small>Group</small><strong>Beshoy · Tony · Fady</strong></div>
-<div class="meta"><small>Topic</small><strong>Sleep habits</strong></div>
-<div class="meta"><small>Example records</small><strong>30 illustrative rows</strong></div>
-</div>
-<div class="notice"><strong>Important — example dataset</strong>This is a designed project draft. The 30 rows and all calculated results are illustrative examples, not responses collected from Genesis students. Replace them with genuine anonymous survey responses before claiming that a survey was conducted.</div>
+<div class="kicker">Academic Year 2026–2027 · Grade 12 · AP Statistics · Trimester 1</div>
+<h1>Our School<br>in Numbers<span style="color:var(--cyan)">.</span></h1><p class="lead">A statistical study of sleep duration and the habits that keep Genesis students awake.</p>
+<div class="hero"><div><small>Student life research · Topic 01</small><br><strong>SLEEP<br>STUDY</strong></div><div style="font-size:54px" aria-hidden="true">☾</div></div>
+<div class="meta"><div><small>School</small><b>Genesis International School</b></div><div><small>Group members</small><b>Beshoy · Tony · Fady</b></div><div><small>Target sample</small><b>At least 30 students</b></div></div>
+<div class="notice"><b>Data integrity</b>This project is a complete survey-and-analysis workspace. It starts with no claimed survey results. Enter the answers you actually collect below; tables, statistics and graphs will update automatically. Do not submit example or invented answers as real student responses.</div>
+<h3>Project introduction</h3><p>This investigation uses statistics to describe students' sleep on a school night and the main reason they stay awake late. It connects to <b>SDG 3: Good Health and Well-being</b> because sleep is part of student health. The project develops problem solving, quantitative reasoning, communication, knowledge construction, real-world problem solving and responsible use of ICT.</p>
+<div class="grid2"><div class="panel soft"><span class="eyebrow">Submission format</span><strong class="big">A3 poster / presentation</strong><p class="small">This print-ready report can be printed or saved as a PDF. Use its sections to prepare the final 3-minute class presentation.</p></div><div class="panel soft"><span class="eyebrow">Submission timing</span><strong class="big">Week 12</strong><p class="small">Upload the soft copy to the shared project folder, or hand in a printed poster as directed by the teacher.</p></div></div>
 </section>
 
-<section class="page" id="question">
-<div class="kicker">01 / The investigation</div>
-<h2>What affects how long students sleep?</h2>
-<p class="subtitle">Sleep is part of everyday student life. Homework, screen time, entertainment and stress may all influence when students go to bed.</p>
-<div class="callout"><strong>Research question</strong>How many hours do Genesis International School students sleep on a school night, and what is the main thing that keeps them awake late?</div>
-<div class="two">
-<div class="panel soft"><span class="eyebrow">Population</span><h3>All Genesis students</h3><p class="muted">Every student enrolled at Genesis International School.</p></div>
-<div class="panel soft"><span class="eyebrow">Target sample</span><h3>At least 30 students</h3><p class="muted">Selected across relevant school groups using an approved method.</p></div>
-</div>
-<h3>Why investigate sleep?</h3>
-<p>Sleep is relevant to students and gives the group two useful kinds of data: a numerical measure of sleep duration and a categorical measure of the main reason for staying awake.</p>
-<h3>Study design</h3>
-<div class="two">
-<div><span class="eyebrow">Type</span><p><b>Observational study</b></p><p class="small">The group records existing habits. No sleep schedules or behaviours are assigned or changed.</p></div>
-<div><span class="eyebrow">What it can show</span><p><b>Patterns and associations</b></p><p class="small">A survey can describe reported habits. It cannot prove that one habit causes another.</p></div>
-</div>
-<div class="warning"><strong>Be precise with the conclusion</strong>Even if phone use is the most common answer, that alone does not prove that phones cause students to sleep less.</div>
+<section class="page" id="question"><div class="kicker">Section I · Step 1 · Investigation</div><h2>Our research question</h2>
+<div class="callout"><b>Research question</b>How many hours do Genesis International School students sleep on a school night, and what is the main thing that keeps them awake late?</div>
+<div class="grid2"><div class="panel"><span class="eyebrow">Population</span><h3>All Genesis students</h3><p>All students enrolled at Genesis International School during the study period.</p></div><div class="panel"><span class="eyebrow">Sample</span><h3>At least 30 students</h3><p>A sample selected from the school population using the sampling procedure described in this report.</p></div></div>
+<h3>Why this topic?</h3><p>Sleep is relevant to student life. It provides one quantitative variable (hours slept) and one categorical variable (main reason for staying awake), allowing us to summarize and compare different kinds of data.</p>
+<h3>Study design: observational</h3><p>This is an <b>observational survey</b>. We ask students about existing habits and do not assign treatments or change how long anyone sleeps. The results can describe the surveyed students, but cannot establish cause and effect.</p>
+<div class="warning"><b>Important interpretation rule</b>If students who report phone use also report fewer hours of sleep, this survey alone cannot prove that phone use caused the shorter sleep.</div>
+<h3>Sampling plan — stratified random sampling</h3><ol><li>Obtain the school's student list or a suitable sampling frame, with permission.</li><li>Divide the population into meaningful strata, such as school track (American, IG and National) or grade bands.</li><li>Record the number of students in each stratum and allocate the target sample proportionally.</li><li>Use a random-number generator to select students within each stratum.</li><li>Invite selected students, keep responses anonymous and record non-responses. Do not replace students by simply asking friends.</li></ol>
+<p><b>Why this method?</b> Stratification can ensure the sample includes different parts of the school rather than only one class or friendship group. The group must follow this procedure before claiming it used stratified random sampling.</p>
+<div class="notice"><b>Group-size approval</b>The teacher's brief requests groups of 4 or 5. This group currently has three members: Beshoy, Tony and Fady. Ask the teacher to approve a group of three or assign a fourth member.</div>
 </section>
 
-<section class="page" id="method">
-<div class="kicker">02 / Sampling and survey</div>
-<h2>A fair way to ask the question</h2>
-<h3>Recommended sampling method: stratified random sampling</h3>
-<ol class="step-list">
-<li><div><b>Divide the population into groups.</b><br>Use school track or grade bands that make sense for the school's structure.</div></li>
-<li><div><b>Find each group's size.</b><br>Record how many students belong to each group.</div></li>
-<li><div><b>Select students randomly.</b><br>Choose students from each group in proportion to its size, aiming for at least 30 in total.</div></li>
-<li><div><b>Ask the same questions.</b><br>Keep responses anonymous and use the same reference school night.</div></li>
-</ol>
-<p><b>Why stratified sampling?</b> It helps include students from different parts of the school instead of relying only on one class or friendship group. Only report this as the method used if the group actually follows these steps.</p>
-<h3>Proposed anonymous questionnaire</h3>
-<table><thead><tr><th style="width:8%">No.</th><th>Question</th><th>Response format</th></tr></thead><tbody>
-<tr><td>01</td><td>Which school track are you in?</td><td>American / IG / National / Other</td></tr>
-<tr><td>02</td><td>What grade or year are you currently in?</td><td>Grade or year</td></tr>
-<tr><td>03</td><td>Approximately how many hours did you sleep on the most recent school night?</td><td>Number; decimals allowed</td></tr>
-<tr><td>04</td><td>What was the main thing that kept you awake late on that night?</td><td>Phone / Homework / Gaming / Stress / TV / Other</td></tr>
+<section class="page" id="method"><div class="kicker">Section II · Step 2 · Survey design</div><h2>Anonymous student questionnaire</h2><p>Use the same wording for every participant. Do not write names, student IDs or other identifying information. The first two questions help describe the sample; the final two measure the study variables.</p>
+<table><thead><tr><th>No.</th><th>Question (read exactly as written)</th><th>Response type</th></tr></thead><tbody>
+<tr><td>1</td><td>Which school track are you currently in?</td><td>American / IG / National / Other</td></tr>
+<tr><td>2</td><td>What grade or year are you currently in?</td><td>Grade or year label</td></tr>
+<tr><td>3</td><td>Approximately how many hours did you sleep on your most recent school night? A decimal is acceptable.</td><td>Numerical, hours</td></tr>
+<tr><td>4</td><td>What was the main thing that kept you awake late on that night?</td><td>Phone / Homework / Gaming / Stress / TV / Other</td></tr>
 </tbody></table>
-<div class="panel soft"><span class="eyebrow">Before collecting responses</span><ul><li>Get teacher approval for the questionnaire first.</li><li>Do not ask for names or identifying details.</li><li>Use neutral wording and one idea per question.</li><li>Do not guess missing answers or fill in responses for students.</li></ul></div>
-<h3>Team responsibilities</h3>
-<div class="role"><b>Beshoy</b><span>Survey lead — approval and coordination</span></div>
-<div class="role"><b>Tony</b><span>Data manager — enter and verify responses</span></div>
-<div class="role"><b>Fady</b><span>Graphs, design and final checking</span></div>
-<p class="small">The teacher's brief requests groups of four or five. Ask for approval to work as a group of three, with combined responsibilities.</p>
+<h3>Question quality check</h3><div class="checklist"><label><input type="checkbox"> Questions use neutral wording and do not suggest a preferred answer.</label><label><input type="checkbox"> Each question asks one thing only (not double-barrelled).</label><label><input type="checkbox"> No double negatives are used.</label><label><input type="checkbox"> The survey does not ask for names or sensitive personal information.</label><label><input type="checkbox"> Numerical answers allow a wide range, including decimal hours.</label><label><input type="checkbox"> The teacher has approved the questionnaire before data collection.</label></div>
+<div class="warning"><b>Approval required before collecting data</b>Show this questionnaire to your teacher and receive approval first. Tick the approval item only after the teacher has actually approved it.</div>
+<h3>Group responsibilities</h3><div class="role"><b>Beshoy</b><span>Survey lead — seek approval, coordinate sampling and invitations.</span></div><div class="role"><b>Tony</b><span>Data manager — maintain raw responses, enter data and check totals.</span></div><div class="role"><b>Fady</b><span>Graph maker, designer and checker — create graphs, format the final product and verify calculations.</span></div>
+<p class="small">For a three-person group, responsibilities are combined. Confirm this arrangement with the teacher.</p>
 </section>
 
-<section class="page" id="variables">
-<div class="kicker">03 / Understanding the variables</div>
-<h2>What kind of data are we collecting?</h2>
-<table><thead><tr><th>Variable</th><th>Data type</th><th>Measurement level</th><th>Why?</th></tr></thead><tbody>
-<tr><td>Hours slept</td><td>Quantitative, continuous</td><td>Ratio</td><td>Time can include decimals and zero means no sleep.</td></tr>
-<tr><td>Main reason awake</td><td>Qualitative / categorical</td><td>Nominal</td><td>Categories have no natural ranking.</td></tr>
-<tr><td>School track</td><td>Qualitative / categorical</td><td>Nominal</td><td>Track names are labels.</td></tr>
-<tr><td>Grade or year</td><td>Qualitative, ordinal</td><td>Ordinal</td><td>Grade levels follow a natural order.</td></tr>
+<section class="page" id="variables"><div class="kicker">Section II · Steps 3–4 · Variables and data</div><h2>Define and classify each variable</h2>
+<table><thead><tr><th>Variable</th><th>Type</th><th>Measurement level</th><th>Reason</th></tr></thead><tbody>
+<tr><td>Hours slept on the most recent school night</td><td>Quantitative, continuous</td><td>Ratio</td><td>Time can be measured in fractions; zero means no sleep and ratios are meaningful.</td></tr>
+<tr><td>Main thing that kept student awake</td><td>Qualitative (categorical)</td><td>Nominal</td><td>Categories are names with no natural order.</td></tr>
+<tr><td>School track</td><td>Qualitative (categorical)</td><td>Nominal</td><td>Track labels have no ranking.</td></tr>
+<tr><td>Grade or year</td><td>Qualitative (ordered category)</td><td>Ordinal</td><td>Grade/year labels have a natural educational order.</td></tr>
 </tbody></table>
-<div class="three">
-<div class="panel soft"><span class="eyebrow">Numerical variable</span><div class="big-stat">Hours</div><p class="small">Sleep duration</p></div>
-<div class="panel soft"><span class="eyebrow">Categorical variable</span><div class="big-stat">Reason</div><p class="small">Main reason awake</p></div>
-<div class="panel soft"><span class="eyebrow">Study type</span><div class="big-stat">Survey</div><p class="small">Observational</p></div>
-</div>
-<h3>Data recording rules</h3>
-<ul><li>Each selected student should appear exactly once.</li><li>Record the reported number of hours accurately.</li><li>Use the same category labels for every response.</li><li>Keep blank or unclear answers identifiable for checking; never invent a value.</li></ul>
-<div class="notice"><strong>Data quality matters</strong>The calculations are only as reliable as the responses collected. Keep the original response sheet so the group can verify every total and graph.</div>
+<h3>Raw data recording rules</h3><ul><li>Record one row per participant and never duplicate a response.</li><li>Enter the number of hours as reported; decimals are allowed.</li><li>Use the exact category choices so categories can be counted consistently.</li><li>Leave a missing answer blank and resolve it from the original response sheet if possible; never guess.</li><li>Keep the original anonymous survey records so totals can be checked.</li></ul>
+<div class="notice"><b>Sample size rule</b>The required minimum is 30 students. The analysis below will clearly show the number of valid records entered and will warn you if fewer than 30 have been recorded.</div>
+<h3>Before analysis: data checks</h3><div class="checklist"><label><input type="checkbox"> At least 30 students were surveyed.</label><label><input type="checkbox"> Students were selected using the stated sampling method.</label><label><input type="checkbox"> Each row represents one real student's response.</label><label><input type="checkbox"> Hours are plausible and entered as numbers.</label><label><input type="checkbox"> Categories are consistent and missing data are not invented.</label><label><input type="checkbox"> The study remained observational; no treatment was assigned.</label></div>
 </section>
 
-<section class="page" id="data">
-<div class="kicker">04 / Example data and distributions</div>
-<h2>From individual answers to a summary</h2>
-<p class="small">The following table is illustrative and is included to demonstrate the statistical calculations.</p>
-<h3>Raw data — 30 example records</h3>
-<table><thead><tr><th>#</th><th>Hours</th><th>Main reason</th><th>#</th><th>Hours</th><th>Main reason</th></tr></thead><tbody id="raw"></tbody></table>
-<h3>Categorical frequency distribution</h3>
-<table><thead><tr><th>Main reason</th><th>Tally</th><th>Frequency</th><th>Percentage</th></tr></thead><tbody>
-<tr><td>Phone</td><td>||||| ||||| |</td><td>11</td><td>36.7%</td></tr>
-<tr><td>Homework</td><td>||||| ||||</td><td>9</td><td>30.0%</td></tr>
-<tr><td>Gaming</td><td>|||</td><td>3</td><td>10.0%</td></tr>
-<tr><td>Stress</td><td>|||</td><td>3</td><td>10.0%</td></tr>
-<tr><td>TV</td><td>||</td><td>2</td><td>6.7%</td></tr>
-<tr><td>Other</td><td>||</td><td>2</td><td>6.7%</td></tr>
-<tr><th>Total</th><th>—</th><th>30</th><th>100.1%*</th></tr>
-</tbody></table>
-<p class="small">*Percentages are rounded to one decimal place, so the displayed values add to 100.1%.</p>
-<h3>Grouped frequency distribution — hours slept</h3>
-<p>Example minimum = 5 hours; maximum = 10 hours. Range = 10 − 5 = 5. For six classes: 5 ÷ 6 = 0.83, rounded up to a convenient class width of 1 hour.</p>
-<table><thead><tr><th>Class limits</th><th>Boundaries</th><th>Midpoint</th><th>Frequency</th><th>Cumulative</th></tr></thead><tbody>
-<tr><td>5 to less than 6</td><td>4.5–5.5</td><td>5</td><td>3</td><td>3</td></tr>
-<tr><td>6 to less than 7</td><td>5.5–6.5</td><td>6</td><td>7</td><td>10</td></tr>
-<tr><td>7 to less than 8</td><td>6.5–7.5</td><td>7</td><td>9</td><td>19</td></tr>
-<tr><td>8 to less than 9</td><td>7.5–8.5</td><td>8</td><td>7</td><td>26</td></tr>
-<tr><td>9 to less than 10</td><td>8.5–9.5</td><td>9</td><td>3</td><td>29</td></tr>
-<tr><td>10 to less than 11</td><td>9.5–10.5</td><td>10</td><td>1</td><td>30</td></tr>
-<tr><th>Total</th><th>—</th><th>—</th><th>30</th><th>30</th></tr>
-</tbody></table>
-<p class="small">If actual responses include decimals or values outside this range, rebuild the class intervals and recalculate every frequency.</p>
+<section class="page" id="entry"><div class="kicker">Live data workspace · Step 3 · Collect responses</div><h2>Enter the real survey responses</h2><p>Use this form after surveying each student. Your records are saved in this browser on this device. Export a CSV backup before changing devices or clearing browser data.</p>
+<div class="panel soft no-print"><form id="entryForm"><div class="formgrid">
+<div class="field"><label for="track">School track</label><select id="track" required><option value="">Choose…</option><option>American</option><option>IG</option><option>National</option><option>Other</option></select></div>
+<div class="field"><label for="grade">Grade / year</label><input id="grade" required maxlength="20" placeholder="e.g. Grade 12"></div>
+<div class="field"><label for="hours">Hours slept (number)</label><input id="hours" type="number" min="0" max="24" step="0.1" required placeholder="e.g. 7.5"></div>
+<div class="field"><label for="reason">Main reason awake</label><select id="reason" required><option value="">Choose…</option><option>Phone</option><option>Homework</option><option>Gaming</option><option>Stress</option><option>TV</option><option>Other</option></select></div>
+</div><div class="form-actions"><button type="submit">ADD RESPONSE</button><button type="button" class="secondary" id="export">EXPORT CSV</button><label class="button secondary" for="importFile">IMPORT CSV</label><input id="importFile" type="file" accept=".csv,text/csv" hidden><button type="button" class="danger" id="clear">CLEAR ALL DATA</button></div><div class="status" id="entryStatus" aria-live="polite">0 valid responses recorded · minimum required: 30</div></form></div>
+<div class="grid3"><div class="panel"><span class="eyebrow">Valid responses</span><strong class="big" id="count">0 / 30</strong></div><div class="panel"><span class="eyebrow">Data completion</span><strong class="big" id="completion">0%</strong></div><div class="panel"><span class="eyebrow">Sample status</span><strong class="big" id="sampleStatus">Not ready</strong></div></div>
+<h3>Raw data sheet</h3><div style="overflow-x:auto"><table id="recordsTable"><thead><tr><th>#</th><th>Track</th><th>Grade/year</th><th>Hours slept</th><th>Main reason</th><th class="no-print">Action</th></tr></thead><tbody id="records"></tbody></table></div>
+<p class="small">Do not enter names or student IDs. The export file contains only the four survey fields and a row number.</p>
 </section>
 
-<section class="page" id="graphs">
-<div class="kicker">05 / Graphical analysis</div>
-<h2>Seeing the pattern</h2>
-<p class="small">All four charts below are based on the illustrative frequency tables on the previous page.</p>
-<div class="chart-card">
-<div class="chart-heading"><strong>01 — Main reason for staying awake</strong><span>Bar chart · Number of responses</span></div>
-<svg viewBox="0 0 700 285" role="img" aria-label="Bar chart showing Phone 11, Homework 9, Gaming 3, Stress 3, TV 2 and Other 2">
-<g class="chart-grid"><path d="M65 30H670M65 75H670M65 120H670M65 165H670M65 210H670"/></g>
-<g class="chart-text" text-anchor="end"><text x="54" y="214">0</text><text x="54" y="169">3</text><text x="54" y="124">6</text><text x="54" y="79">9</text><text x="54" y="34">12</text></g>
-<g fill="#b84c2b"><rect x="91" y="45" width="58" height="165"/><rect x="188" y="75" width="58" height="135"/><rect x="285" y="165" width="58" height="45"/><rect x="382" y="165" width="58" height="45"/><rect x="479" y="180" width="58" height="30"/><rect x="576" y="180" width="58" height="30"/></g>
-<g class="chart-value" text-anchor="middle"><text x="120" y="38">11</text><text x="217" y="68">9</text><text x="314" y="158">3</text><text x="411" y="158">3</text><text x="508" y="173">2</text><text x="605" y="173">2</text></g>
-<g class="chart-text" text-anchor="middle"><text x="120" y="235">Phone</text><text x="217" y="235">Homework</text><text x="314" y="235">Gaming</text><text x="411" y="235">Stress</text><text x="508" y="235">TV</text><text x="605" y="235">Other</text></g>
-<path class="axis" d="M65 20V210H670"/>
-<text class="chart-text" x="360" y="270" text-anchor="middle">Main reason</text><text class="chart-text" transform="translate(15 120) rotate(-90)" text-anchor="middle">Frequency</text>
-</svg></div>
-<div class="chart-card">
-<div class="chart-heading"><strong>02 — Hours of sleep</strong><span>Histogram · Frequency</span></div>
-<svg viewBox="0 0 700 260" role="img" aria-label="Histogram with frequencies 3, 7, 9, 7, 3, 1 for hours 5 to 10">
-<g class="chart-grid"><path d="M65 25H670M65 61H670M65 97H670M65 133H670M65 169H670M65 205H670"/></g>
-<g class="chart-text" text-anchor="end"><text x="54" y="209">0</text><text x="54" y="173">2</text><text x="54" y="137">4</text><text x="54" y="101">6</text><text x="54" y="65">8</text><text x="54" y="29">10</text></g>
-<g fill="#b8c9ce" stroke="#203849" stroke-width="1.5"><rect x="66" y="151" width="100" height="54"/><rect x="166" y="79" width="100" height="126"/><rect x="266" y="43" width="100" height="162"/><rect x="366" y="79" width="100" height="126"/><rect x="466" y="151" width="100" height="54"/><rect x="566" y="187" width="100" height="18"/></g>
-<g class="chart-value" text-anchor="middle"><text x="116" y="144">3</text><text x="216" y="72">7</text><text x="316" y="36">9</text><text x="416" y="72">7</text><text x="516" y="144">3</text><text x="616" y="180">1</text></g>
-<g class="chart-text" text-anchor="middle"><text x="116" y="228">5–&lt;6</text><text x="216" y="228">6–&lt;7</text><text x="316" y="228">7–&lt;8</text><text x="416" y="228">8–&lt;9</text><text x="516" y="228">9–&lt;10</text><text x="616" y="228">10–&lt;11</text></g>
-<path class="axis" d="M65 20V205H670"/><text class="chart-text" x="360" y="250" text-anchor="middle">Hours slept</text>
-</svg></div>
-<div class="two">
-<div class="chart-card">
-<div class="chart-heading"><strong>03 — Frequency polygon</strong><span>Midpoint vs frequency</span></div>
-<svg viewBox="0 0 330 220" role="img" aria-label="Frequency polygon peaking at 7 hours">
-<g class="chart-grid"><path d="M35 25H310M35 70H310M35 115H310M35 160H310"/></g><path class="axis" d="M35 20V165H310"/>
-<g class="chart-text" text-anchor="end"><text x="29" y="164">0</text><text x="29" y="119">3</text><text x="29" y="74">6</text><text x="29" y="29">9</text></g>
-<polyline points="55,120 103,70 151,40 199,70 247,120 295,150" fill="none" stroke="#b84c2b" stroke-width="3"/>
-<g fill="#b84c2b"><circle cx="55" cy="120" r="4"/><circle cx="103" cy="70" r="4"/><circle cx="151" cy="40" r="4"/><circle cx="199" cy="70" r="4"/><circle cx="247" cy="120" r="4"/><circle cx="295" cy="150" r="4"/></g>
-<g class="chart-text" text-anchor="middle"><text x="55" y="184">5</text><text x="103" y="184">6</text><text x="151" y="184">7</text><text x="199" y="184">8</text><text x="247" y="184">9</text><text x="295" y="184">10</text></g>
-<text class="chart-text" x="170" y="207" text-anchor="middle">Class midpoint (hours)</text>
-</svg>
-</div>
-<div class="chart-card">
-<div class="chart-heading"><strong>04 — Cumulative frequency</strong><span>Ogive · cumulative number of students</span></div>
-<svg viewBox="0 0 330 220" role="img" aria-label="Ogive reaches cumulative frequency 30">
-<g class="chart-grid"><path d="M35 25H310M35 70H310M35 115H310M35 160H310"/></g><path class="axis" d="M35 20V165H310"/>
-<g class="chart-text" text-anchor="end"><text x="29" y="164">0</text><text x="29" y="119">10</text><text x="29" y="74">20</text><text x="29" y="29">30</text></g>
-<polyline points="55,150 103,115 151,70 199,35 247,20 295,10" fill="none" stroke="#203849" stroke-width="3"/>
-<g fill="#203849"><circle cx="55" cy="150" r="4"/><circle cx="103" cy="115" r="4"/><circle cx="151" cy="70" r="4"/><circle cx="199" cy="35" r="4"/><circle cx="247" cy="20" r="4"/><circle cx="295" cy="10" r="4"/></g>
-<g class="chart-text" text-anchor="middle"><text x="55" y="184">5.5</text><text x="103" y="184">6.5</text><text x="151" y="184">7.5</text><text x="199" y="184">8.5</text><text x="247" y="184">9.5</text><text x="295" y="184">10.5</text></g>
-<text class="chart-text" x="170" y="207" text-anchor="middle">Upper class boundary</text>
-</svg>
-</div>
-</div>
+<section class="page" id="analysis"><div class="kicker">Step 4 · Frequency distributions</div><h2>Organize the responses</h2><div class="notice" id="analysisNotice"><b>Waiting for real responses</b>Enter survey records in the data workspace. The frequency distributions will be calculated from the records you enter.</div>
+<h3>Categorical frequency distribution — main reason awake</h3><div style="overflow-x:auto"><table><thead><tr><th>Category</th><th>Tally</th><th>Frequency</th><th>Percent</th></tr></thead><tbody id="catTable"><tr><td colspan="4">No data entered yet.</td></tr></tbody></table></div>
+<h3>Grouped frequency distribution — hours slept</h3><p id="classCalc" class="small">Class width and class intervals will be calculated after data entry.</p><div style="overflow-x:auto"><table><thead><tr><th>Class limits / interval</th><th>Class boundaries</th><th>Midpoint</th><th>Frequency</th><th>Cumulative frequency</th></tr></thead><tbody id="groupTable"><tr><td colspan="5">No data entered yet.</td></tr></tbody></table></div>
+<p class="small">The numerical distribution uses six equal-width classes (within the teacher's required 5–8 classes). Frequencies and cumulative frequencies update from valid records.</p>
 </section>
 
-<section class="page" id="conclusion">
-<div class="kicker">06 / Interpretation and reflection</div>
-<h2>What can we learn from the example?</h2>
-<div class="notice"><strong>Read this correctly</strong>These are calculations from an illustrative dataset, not findings from a real Genesis student survey.</div>
-<div class="three">
-<div class="panel soft"><span class="eyebrow">Mean</span><div class="big-stat">7.1 h</div><p class="small">Average sleep duration</p></div>
-<div class="panel soft"><span class="eyebrow">Median</span><div class="big-stat">7 h</div><p class="small">Middle observation</p></div>
-<div class="panel soft"><span class="eyebrow">Mode</span><div class="big-stat">7 h</div><p class="small">Most frequent value</p></div>
-</div>
-<div class="insight"><div class="number">01</div><div><strong>Mean = 7.1 hours</strong><p class="small">The 30 example values add to 213 hours. Dividing 213 by 30 gives 7.1 hours.</p></div></div>
-<div class="insight"><div class="number">02</div><div><strong>Seven hours is the mode</strong><p class="small">Nine of the 30 example records show 7 hours of sleep.</p></div></div>
-<div class="insight"><div class="number">03</div><div><strong>Phone is the most common category</strong><p class="small">11 of 30 example responses select phone, equal to 36.7%.</p></div></div>
-<h3>Shape of the distribution</h3>
-<p>The example distribution is unimodal, with its highest frequency at 7 hours. Frequencies decrease toward both ends. A sample of 30 should still be interpreted cautiously.</p>
-<h3>Conclusion</h3>
-<p>In this illustrative dataset, sleep duration clusters around 7 hours and phone use is the most frequently selected reason for staying awake. A real survey with similar results could motivate further questions, but it would not prove that phone use causes shorter sleep.</p>
-<h3>Limitations to discuss</h3>
-<ul><li>A sample of 30 may not represent the whole school.</li><li>Students may misremember or round their sleep duration.</li><li>One “main reason” does not capture situations with several causes.</li><li>Responses may differ by grade, track, weekday or exam period.</li></ul>
-<div class="warning"><strong>Don't be fooled</strong>A graph or percentage can mislead when the sample is biased, the axis is manipulated, or an association is presented as proof of cause and effect. Always ask who was surveyed, how they were selected and what the question measured.</div>
-<h3>Three-minute presentation plan</h3>
-<div class="role"><b>Beshoy · Introduction</b><span>Question, population and sampling plan</span></div>
-<div class="role"><b>Tony · Data</b><span>Variables, frequency tables and graphs</span></div>
-<div class="role"><b>Fady · Findings</b><span>Statistics, limitation and reflection</span></div>
-<p class="small">Before final submission, replace the example records, tables, charts and calculations with actual responses collected after teacher approval. Every group member should speak during the presentation.</p>
+<section class="page" id="graphs"><div class="kicker">Step 5 · Display the data</div><h2>Four required graphs</h2><p>Each graph is generated from the entered responses and includes a title, labelled axes and an appropriate scale.</p>
+<div class="chartbox"><h3>1. Bar graph — main reason for staying awake</h3><p>X-axis: Main reason · Y-axis: Number of students</p><div id="barGraph"><p>Graph will appear after responses are entered.</p></div></div>
+<div class="chartbox"><h3>2. Histogram — hours slept</h3><p>X-axis: Hours slept (class intervals) · Y-axis: Number of students</p><div id="histGraph"><p>Graph will appear after responses are entered.</p></div></div>
+<div class="chartbox"><h3>3. Frequency polygon — hours slept</h3><p>X-axis: Class midpoint (hours) · Y-axis: Frequency</p><div id="polyGraph"><p>Graph will appear after responses are entered.</p></div></div>
+<div class="chartbox"><h3>4. Ogive — cumulative frequency</h3><p>X-axis: Upper class boundary (hours) · Y-axis: Cumulative frequency</p><div id="ogiveGraph"><p>Graph will appear after responses are entered.</p></div></div>
+</section>
+
+<section class="page" id="final"><div class="kicker">Step 6 · Findings, conclusion and presentation</div><h2>What do the numbers tell us?</h2><div class="notice" id="findingsNotice"><b>Findings not ready</b>Enter at least 30 real responses to generate three numerical findings.</div>
+<div id="findings"><p class="muted">Your three findings will appear here after data entry.</p></div>
+<h3>Shape of the numerical distribution</h3><p id="shapeText">The shape will be described from the completed histogram. Check the histogram before writing your final interpretation.</p>
+<h3>Conclusion and reflection</h3><p id="conclusionText">After collecting the data, summarize what the sample suggests about sleep duration and the most common reason students stay awake. Limit conclusions to the students surveyed and the method actually used.</p>
+<h3>Limitations</h3><ul><li>A sample of 30 may not fully represent the whole school, especially if some groups are underrepresented.</li><li>Students may misremember or round their sleep duration (self-report / recall bias).</li><li>Asking for one main reason does not capture situations with multiple causes.</li><li>A one-night survey may not represent a student's usual sleep pattern.</li></ul>
+<div class="warning"><b>DON'T BE FOOLED</b>Percentages can mislead if the sample is biased or the sample size is hidden. A graph can exaggerate differences if its axis is distorted. An association does not prove cause and effect. Always check who was surveyed, how they were selected, how the question was worded and what the graph actually shows.</div>
+<h3>Three-minute presentation plan — every member speaks</h3><div class="role"><b>Beshoy · 1 min</b><span>Introduce the research question, population, sample, sampling method and survey questions.</span></div><div class="role"><b>Tony · 1 min</b><span>Explain variable types, frequency distributions and the four graphs.</span></div><div class="role"><b>Fady · 1 min</b><span>Present the three findings, distribution shape, conclusion, limitation and “Don't be fooled” warning.</span></div>
+<h3>Final submission checklist</h3><div class="checklist"><label><input type="checkbox"> Teacher approved the survey before collection.</label><label><input type="checkbox"> At least 30 real students were surveyed using the stated sampling method.</label><label><input type="checkbox"> Raw data sheet contains every valid response.</label><label><input type="checkbox"> Variables, types, measurement levels and study type are identified.</label><label><input type="checkbox"> Categorical table includes tallies, frequencies and percentages.</label><label><input type="checkbox"> Grouped table has 5–8 classes, width calculation, limits, boundaries, midpoints, frequencies and cumulative frequencies.</label><label><input type="checkbox"> Bar graph, histogram, frequency polygon and ogive are titled and both axes are labelled.</label><label><input type="checkbox"> Three findings include numbers and refer to the actual sample.</label><label><input type="checkbox"> Distribution shape, conclusion, limitation and “Don't be fooled” box are included.</label><label><input type="checkbox"> The group has prepared a 3-minute presentation and every member speaks.</label><label><input type="checkbox"> Group-of-three arrangement has teacher approval (brief requests 4–5).</label></div>
+<p class="small">Print / Save PDF after entering and checking your real survey responses. The exported PDF will include the current tables and graphs.</p>
 </section>
 </main>
 <script>
-const data=[[5,"Phone"],[6,"Homework"],[7,"Phone"],[6,"Homework"],[8,"Gaming"],[7,"Phone"],[5,"Stress"],[6,"Phone"],[7,"Homework"],[8,"TV"],[7,"Phone"],[6,"Homework"],[9,"Other"],[8,"Phone"],[7,"Gaming"],[6,"Stress"],[8,"Homework"],[9,"Phone"],[7,"Homework"],[5,"Phone"],[8,"Gaming"],[6,"Homework"],[7,"Phone"],[9,"Stress"],[8,"TV"],[7,"Homework"],[10,"Other"],[6,"Phone"],[8,"Homework"],[7,"Phone"]];
-const raw=document.getElementById("raw");
-for(let i=0;i<15;i++){const row=document.createElement("tr");[i+1,data[i][0],data[i][1],i+16,data[i+15][0],data[i+15][1]].forEach(value=>{const cell=document.createElement("td");cell.textContent=value;row.appendChild(cell)});raw.appendChild(row)}
-</script>
-</body>
-</html>
+const KEY='genesisSleepSurvey2026';
+let rows=[];try{rows=JSON.parse(localStorage.getItem(KEY)||'[]');if(!Array.isArray(rows))rows=[];}catch(e){rows=[];}
+const $=id=>document.getElementById(id);
+const categories=['Phone','Homework','Gaming','Stress','TV','Other'];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function save(){localStorage.setItem(KEY,JSON.stringify(rows));render();}
+function valid(r){return r&&typeof r.track==='string'&&typeof r.grade==='string'&&Number.isFinite(Number(r.hours))&&Number(r.hours)>=0&&Number(r.hours)<=24&&categories.includes(r.reason);}
+function tally(n){let s='';for(let i=0;i<n;i++)s+=(i%5===0?' ':'|');return s.trim()||'—';}
+function svgChart({values,labels,max,yTitle,xTitle,type='bar',boundaries=false}) {
+ const W=720,H=300,L=62,R=18,T=20,B=58,plotW=W-L-R,plotH=H-T-B,step=max>0?max/5:1;
+ let out='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+esc(xTitle+' versus '+yTitle)+'">';
+ for(let i=0;i<=5;i++){let y=T+plotH-i*plotH/5,v=Math.round(step*i*100)/100;out+='<line class="chart-grid" x1="'+L+'" y1="'+y+'" x2="'+(W-R)+'" y2="'+y+'"/><text class="chart-text" x="'+(L-9)+'" y="'+(y+4)+'" text-anchor="end">'+v+'</text>';}
+ out+='<path class="axis" d="M'+L+' '+T+'V'+(T+plotH)+'H'+(W-R)+'"/>';
+ const n=values.length,slot=plotW/n;
+ if(type==='bar'||type==='hist'){values.forEach((v,i)=>{let h=v/max*plotH,x=L+i*slot+(type==='bar'?slot*.18:0),w=slot*(type==='bar'?.64:1),y=T+plotH-h;out+='<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="#16a9cf" stroke="#123b59"/><text class="chart-val" x="'+(x+w/2)+'" y="'+(y-6)+'" text-anchor="middle">'+v+'</text><text class="chart-text" x="'+(L+(i+.5)*slot)+'" y="'+(T+plotH+19)+'" text-anchor="middle">'+esc(labels[i])+'</text>';});}
+ else {let pts=values.map((v,i)=>({x:L+(i+.5)*slot,y:T+plotH-v/max*plotH}));if(type==='ogive'){pts=values.map((v,i)=>({x:L+(i+1)*slot,y:T+plotH-v/max*plotH}));pts.unshift({x:L,y:T+plotH});}out+='<polyline points="'+pts.map(p=>p.x+','+p.y).join(' ')+'" fill="none" stroke="#b84c2b" stroke-width="3"/>';pts.forEach((p,i)=>{out+='<circle cx="'+p.x+'" cy="'+p.y+'" r="4" fill="#b84c2b"/>';if(i>0||type!=='ogive')out+='<text class="chart-text" x="'+p.x+'" y="'+(T+plotH+19)+'" text-anchor="middle">'+esc(type==='ogive'?labels[i-1]:labels[i])+'</text>';});}
+ out+='<text class="chart-text" x="'+(L+plotW/2)+'" y="'+(H-9)+'" text-anchor="middle">'+esc(xTitle)+'</text><text class="chart-text" transform="translate(15 '+(T+plotH/2)+') rotate(-90)" text-anchor="middle">'+esc(yTitle)+'</text></svg>';return out;
+}
+function analyze(){
+ const hours=rows.map(r=>Number(r.hours)).sort((a,b)=>a-b),n=hours.length;
+ if(!n)return null;
+ const min=hours[0],max=hours[n-1],range=max-min,mean=hours.reduce((a,b)=>a+b,0)/n,median=n%2?hours[(n-1)/2]:(hours[n/2-1]+hours[n/2])/2;
+ const freq={};hours.forEach(v=>freq[v]=(freq[v]||0)+1);
+ let modeVal=Object.keys(freq).sort((a,b)=>freq[b]-freq[a]||Number(a)-Number(b))[0],modeCount=freq[modeVal];
+ let width=range===0?1:Math.ceil((range/6)*10)/10;if(width<=0)width=1;
+ let start=Math.floor(min/width)*width;let classes=[];
+ for(let i=0;i<6;i++){let lo=+(start+i*width).toFixed(6),hi=+(lo+width).toFixed(6),f=hours.filter(v=>v>=lo&&(i===5?v<=hi:v<hi)).length;classes.push({lo,hi,mid:+((lo+hi)/2).toFixed(3),f,cum:0});}
+ let cum=0;classes.forEach(c=>{cum+=c.f;c.cum=cum;});
+ const cat=categories.map(name=>({name,f:rows.filter(r=>r.reason===name).length})).filter(x=>x.f>0);
+ const top=[...cat].sort((a,b)=>b.f-a.f)[0];
+ return {hours,n,min,max,range,mean,median,modeVal:Number(modeVal),modeCount,width,classes,cat,top,percent:x=>100*x/n};
+}
+function render(){
+ rows=rows.filter(valid);
+ const a=analyze(),n=rows.length;
+ $('count').textContent=n+' / 30';$('completion').textContent=Math.min(100,Math.round(n/30*100))+'%';$('sampleStatus').textContent=n>=30?'Minimum met':'Not ready';
+ $('entryStatus').textContent=n+' valid responses recorded · '+(n>=30?'minimum sample reached':'minimum required: 30');
+ $('records').innerHTML=rows.length?rows.map((r,i)=>'<tr><td>'+ (i+1)+'</td><td>'+esc(r.track)+'</td><td>'+esc(r.grade)+'</td><td>'+Number(r.hours).toFixed(1).replace(/\.0$/,'')+'</td><td>'+esc(r.reason)+'</td><td class="no-print"><button class="danger" data-remove="'+i+'">Remove</button></td></tr>').join(''):'<tr><td colspan="6">No responses recorded yet.</td></tr>';
+ if(!a){$('analysisNotice').innerHTML='<b>Waiting for real responses</b>Enter survey records in the data workspace. Tables and graphs will calculate automatically.';$('catTable').innerHTML='<tr><td colspan="4">No data entered yet.</td></tr>';$('groupTable').innerHTML='<tr><td colspan="5">No data entered yet.</td></tr>';['barGraph','histGraph','polyGraph','ogiveGraph'].forEach(id=>$(id).innerHTML='<p>Graph will appear after responses are entered.</p>');$('findings').innerHTML='<p class="muted">Your three findings will appear here after data entry.</p>';$('findingsNotice').innerHTML='<b>Findings not ready</b>Enter at least 30 real responses to generate findings.';return;}
+ $('analysisNotice').innerHTML='<b>Current dataset: '+n+' valid responses</b>'+(n>=30?'The minimum sample size has been reached.':'You still need '+(30-n)+' more valid responses to meet the minimum of 30.')+' Results describe only the records entered.';
+ $('catTable').innerHTML=a.cat.map(c=>'<tr><td>'+esc(c.name)+'</td><td>'+tally(c.f)+'</td><td>'+c.f+'</td><td>'+a.percent(c.f).toFixed(1)+'%</td></tr>').join('')+'<tr><th>Total</th><th>—</th><th>'+n+'</th><th>100.0%</th></tr>';
+ $('classCalc').textContent='Range = maximum − minimum = '+a.max+' − '+a.min+' = '+a.range.toFixed(2)+' hours. Six classes: '+a.range.toFixed(2)+' ÷ 6 = '+(a.range/6).toFixed(2);+'; rounded up to class width '+a.width+'.';
+ $('classCalc').textContent+=' Class width used = '+a.width+' hours (rounded up to a convenient value).';
+ $('groupTable').innerHTML=a.classes.map(c=>'<tr><td>'+c.lo.toFixed(1)+' to less than '+c.hi.toFixed(1)+'</td><td>'+c.lo.toFixed(1)+' – '+c.hi.toFixed(1)+'</td><td>'+c.mid.toFixed(2)+'</td><td>'+c.f+'</td><td>'+c.cum+'</td></tr>').join('')+'<tr><th>Total</th><th>—</th><th>—</th><th>'+n+'</th><th>'+n+'</th></tr>';
+ const barMax=Math.max(1,...a.cat.map(c=>c.f)),histMax=Math.max(1,...a.classes.map(c=>c.f)),cumMax=Math.max(1,n);
+ $('barGraph').innerHTML=svgChart({values:a.cat.map(c=>c.f),labels:a.cat.map(c=>c.name),max:barMax*1.15,yTitle:'Students',xTitle:'Main reason',type:'bar'});
+ $('histGraph').innerHTML=svgChart({values:a.classes.map(c=>c.f),labels:a.classes.map(c=>c.lo.toFixed(1)+'–'+c.hi.toFixed(1)),max:histMax*1.15,yTitle:'Frequency',xTitle:'Hours slept',type:'hist'});
+ $('polyGraph').innerHTML=svgChart({values:a.classes.map(c=>c.f),labels:a.classes.map(c=>String(c.mid)),max:histMax*1.15,yTitle:'Frequency',xTitle:'Class midpoint (hours)',type:'poly'});
+ $('ogiveGraph').innerHTML=svgChart({values:a.classes.map(c=>c.cum),labels:a.classes.map(c=>c.hi.toFixed(1)),max:cumMax*1.08,yTitle:'Cumulative frequency',xTitle:'Upper class boundary (hours)',type:'ogive'});
+ const findings=[['Average sleep duration',a.mean.toFixed(2)+' hours. The '+n+' recorded values have a mean of '+a.mean.toFixed(2)+' hours.'],['Typical middle value','The median is '+a.median.toFixed(2)+' hours; half the recorded values are at or below this value and half are at or above it.'],['Most common reason',a.top? a.top.name+' was selected by '+a.top.f+' of '+n+' students ('+a.percent(a.top.f).toFixed(1)+'%).':'No category data.']];
+ $('findings').innerHTML=findings.map((f,i)=>'<div class="finding"><div class="num">0'+(i+1)+'</div><div><strong>'+esc(f[0])+'</strong><p>'+esc(f[1])+'</p></div></div>').join('');
+ $('findingsNotice').innerHTML='<b>'+(n>=30?'Minimum sample size reached':'Provisional results — sample too small')+'</b>'+(n>=30?'These findings are calculated from the records entered. Confirm the sampling procedure and data accuracy before presenting.':'The teacher requires at least 30 students; add '+(30-n)+' more valid responses.');
+ const peak=a.classes.reduce((m,c)=>c.f>m.f?c:m,a.classes[0]);const first=a.classes[0].f,last=a.classes[a.classes.length-1].f;
+ $('shapeText').textContent='The highest class is '+peak.lo.toFixed(1)+' to less than '+peak.hi.toFixed(1)+' hours ('+peak.f+' students). Describe the shape by inspecting the histogram: note whether it is approximately symmetric, skewed left/right, uniform or has more than one peak. Do not label it bell-shaped unless the graph supports that description.';
+ $('conclusionText').textContent='In this sample of '+n+' students, the mean sleep duration is '+a.mean.toFixed(2)+' hours and the median is '+a.median.toFixed(2)+' hours. The most frequently selected main reason for staying awake is '+(a.top?a.top.name:'not available')+'. These results describe the students who responded; they should not be generalized to all Genesis students unless the sample was selected appropriately. This observational survey cannot prove cause and effect.';
+}
+$('entryForm').addEventListener('submit',e=>{e.preventDefault();const r={track:$('track').value,grade:$('grade').value.trim(),hours:Number($('hours').value),reason:$('reason').value};if(!valid(r)){alert('Please complete every field and enter a valid number of hours from 0 to 24.');return;}rows.push(r);save();$('entryForm').reset();$('track').focus();});
+$('records').addEventListener('click',e=>{const b=e.target.closest('[data-remove]');if(b){rows.splice(Number(b.dataset.remove),1);save();}});
+$('clear').addEventListener('click',()=>{if(confirm('Delete every saved response from this browser? Export a CSV backup first if needed.')){rows=[];save();}});
+$('export').addEventListener('click',()=>{const lines=[['Track','Grade or year','Hours slept','Main reason'],...rows.map(r=>[r.track,r.grade,r.hours,r.reason])];const csv=lines.map(line=>line.map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(',')).join('\r\n');const blob=new Blob([csv],{type:'text/csv;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='genesis-sleep-survey-responses.csv';a.click();URL.revokeObjectURL(url);});
+$('importFile').addEventListener('change',async e=>{const file=e.target.files[0];if(!file)return;const text=await file.text();const lines=text.trim().split(/\r?\n/).slice(1);let imported=[];for(const line of lines){const cells=line.match(/("([^"]|"")*"|[^,]*)(,|$)/g)||[];const vals=cells.map(x=>x.replace(/,$/,'').replace(/^"|"$/g,'').replace(/""/g,'"'));if(vals.length>=4){const r={track:vals[0],grade:vals[1],hours:Number(vals[2]),reason:vals[3]};if(valid(r))imported.push(r);}}if(imported.length){rows=rows.concat(imported);save();$('entryStatus').textContent='Imported '+imported.length+' valid records.';}else alert('No valid records found. Use the CSV format created by Export CSV.');e.target.value='';});
+render();
+</script></body></html>
